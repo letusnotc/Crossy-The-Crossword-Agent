@@ -54,6 +54,11 @@ def _leaks(answer, clue):
         len(w) >= 4 and (w in answer or answer in w) for w in _plain(clue).split())
 
 
+def _giveaway(answers, pool):
+    """An answer whose clue gives away another answer in the same puzzle, if there is one."""
+    return next((b for b in answers for a in answers if a != b and _leaks(a, pool[b]["clue"])), None)
+
+
 def _candidates(articles, rules, taken):
     """Entries that code can prove come from the article, as {answer: {kind, clue, quote, article}}."""
     headlines = {w for a in articles for w in _plain(a["title"]).split()}
@@ -102,7 +107,11 @@ def create(articles, strategy, puzzle_id):
         pool.update(_reviewed(_candidates(articles, strategy["rules"], set(pool))))
         kinds = {answer: e["kind"] for answer, e in pool.items()}
         for mix in mixes:
-            layout = build(kinds, mix, tries=2000 if mix == strategy["mix"] else 200)  # under 1 try in 20 fits
+            while layout := build(kinds, mix, tries=2000 if mix == strategy["mix"] else 200):  # under 1 try in 20 fits
+                bad = _giveaway([w["answer"] for w in layout["words"]], pool)
+                if not bad:
+                    break
+                del kinds[bad]
             if layout:
                 break
         if layout:

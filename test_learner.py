@@ -3,6 +3,7 @@ import contextlib
 import io
 import json
 import tempfile
+from collections import Counter
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -68,7 +69,7 @@ for bad in (("add", "", "Leave out dates.", [], "w"), ("add", "", "Leave out dat
     edits(bad)
     assert learner.edit_rules(old, *args)[:2] == (old, []), bad
 
-# The loop: keeps a better change, undoes a worse one, leaves a good puzzle alone, and survives a crash.
+# The loop: keeps a clearly better change, undoes one that only ties, leaves a good puzzle alone, and survives a crash.
 run.OUT = Path(tempfile.mkdtemp()) / "results"
 run.load_day, run.read_news = lambda day: [day], lambda articles: {}
 used, crash_on = [], None
@@ -81,9 +82,17 @@ def create(articles, strategy, puzzle_id):
     return {**sample, "puzzle_id": puzzle_id}, KINDS
 
 
-SCORES = {"round-1": (8, 8, 8), "practice-1": (7, 6, 6), "round-2": (7, 6, 6), "practice-2": (3, 3, 3), "round-3": (5, 5, 6)}
+SCORES = {"round-1": (8, 8, 8), "practice-1": (7, 6, 6), "round-2": (7, 6, 6), "practice-2": (6, 7, 5), "round-3": (5, 5, 6)}
 run.create = create
-run.play_all = lambda puzzle, memory: puzzle_with(SCORES.get(puzzle["puzzle_id"], (5, 5, 5)))["plays"]
+played = Counter()
+
+
+def play_all(puzzle, memory):
+    played[puzzle["puzzle_id"]] += 1
+    return puzzle_with(SCORES.get(puzzle["puzzle_id"], (5, 5, 5)))["plays"]
+
+
+run.play_all = play_all
 edits(("add", "", "Leave out dates and numbers.", [IDS[0]], "w"))
 days, quiet = ["2026-12-01", "2026-12-02", "2026-12-03"], io.StringIO()
 with contextlib.redirect_stdout(quiet):
@@ -95,6 +104,7 @@ with contextlib.redirect_stdout(quiet):
         crash_on = None
     run.learn(days)
 assert used == [("round-1", 0), ("practice-1", 1), ("round-2", 1), ("practice-2", 2), ("round-3", 1)]
+assert played == {"round-1": 3, "practice-1": 3, "round-2": 3, "practice-2": 3, "round-3": 1}  # both puzzles replayed equally
 log = (run.OUT / "improvement_log.md").read_text(encoding="utf-8")
 assert [log.count(x) for x in ("## Round", "Kept:", "Undone:", "nothing was changed")] == [3, 1, 1, 1]
 state = run.load(run.OUT / "state.json")
