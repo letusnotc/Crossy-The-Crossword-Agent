@@ -8,7 +8,7 @@ calls = []
 def fake_get(params):
     calls.append(params)
     c = params["categories"]
-    item = lambda title, when="2026-12-30 10:00:00", text="On the day the team won the cup. " * 20: dict(title=title, text=text, url="https://e.com", publish_date=when)
+    item = lambda title, when="2026-12-30 10:00:00", text="On the day the team won the cup. " * 30: dict(title=title, text=text, url="https://e.com", publish_date=when)
     return {"news": [item(c), item(c), item("shared"), item("It&#039;s " + c), item("french " + c, text="Au Sud-Kivu, les violences " * 30), item("wrong day " + c, "2026-12-29 23:59:59"),
                      item("stub " + c, text="the the the " * 52), item("empty " + c, text=None)]}
 
