@@ -18,8 +18,9 @@ from learner import observe, off_target, propose, scores
 from player import play_all, read_news
 
 OUT = Path(__file__).with_name("results")
-LEARNING_DAYS = ["2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]  # none used while building this
+LEARNING_DAYS = ["2026-12-19", "2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28"]  # the player and creator never ran on these before
 REPEATS = 3  # plays per puzzle when comparing, because one play can be lucky
+MIN_GAIN = 1  # words closer to target, on average, before a change is kept: smaller gains are often luck
 
 
 def save(name, data):
@@ -41,13 +42,18 @@ def make_and_play(articles, memory, strategy, puzzle_id):
     return puzzle, kinds
 
 
+def replay(puzzle, memory):
+    """Its first play, then more of the same puzzle."""
+    return [puzzle["plays"]] + [play_all(puzzle, memory) for _ in range(REPEATS - 1)]
+
+
 def table(plays):
     return "| Persona | Solved | Gave up |\n|---|---|---|\n" + "\n".join(
         f"| {p['persona']} | {p['words_solved']} of 8 | {'yes' if p['gave_up'] else 'no'} |" for p in plays)
 
 
 def learn(days):
-    """Play, work out what to change, try the change on a practice puzzle, and keep it only if it did no worse."""
+    """Play, work out what to change, try the change on a practice puzzle, and keep it only if it did clearly better."""
     state = {"days": days, "done": 0, "strategy": load(Path(__file__).with_name("strategy.json")), "evidence": [], "history": [],
              "log": "# Improvement log\n\nWritten by the code. Target: each persona solves 5 or 6 of 8. "
                     '"Off target" is how many words the three personas are away from that in total, so 0 is perfect.\n'}
@@ -76,14 +82,15 @@ def learn(days):
             entry += [f"**What went wrong:** {diagnosis}\n"]
             if notes:
                 practice, practice_kinds = make_and_play(articles, memory, new, f"practice-{number}")
-                after = off_target(practice["plays"])
+                old, after = (sum(map(off_target, replay(p, memory))) for p in (puzzle, practice))
                 state["evidence"].append(observe(practice, practice_kinds))
                 for rule in new["rules"]:
-                    rule["results"].append(after)
-                kept = after <= before
+                    rule["results"].append(round(after / REPEATS, 1))
+                kept = old - after >= MIN_GAIN * REPEATS
                 entry += ["**Changes tried:**\n", *[f"- {n}" for n in notes],
-                          f"\n**Practice puzzle, same news:** {scores(practice['plays'])}, {after} off target.\n"]
-                summary = f"{'Kept' if kept else 'Undone'}: the practice puzzle was {after} off target, against {before} before."
+                          f"\n**Practice puzzle, same news:** {scores(practice['plays'])}, {off_target(practice['plays'])} off target on its first play.\n"]
+                summary = (f"{'Kept' if kept else 'Undone'}: over {REPEATS} plays each, the practice puzzle averaged {after / REPEATS:.1f} off target, "
+                           f"against {old / REPEATS:.1f} for this round's puzzle. A change must gain at least {MIN_GAIN}.")
                 state["history"].append(f"Round {number}: {'; '.join(notes)}. {summary}")
                 if kept:
                     state["strategy"] = new
@@ -117,8 +124,7 @@ def final(days):
             puzzle, _ = make_and_play(articles, memory, state["strategy"], f"final-{number}")
             save(f"final-{number}.json", puzzle)
             baseline, _ = make_and_play(articles, memory, first, f"baseline-{number}")
-            plays = {name: [p["plays"]] + [play_all(p, memory) for _ in range(REPEATS - 1)]
-                     for name, p in (("first", baseline), ("learned", puzzle))}
+            plays = {name: replay(p, memory) for name, p in (("first", baseline), ("learned", puzzle))}
             save(path.name, {"day": day, **{name: [scores(p) for p in runs] for name, runs in plays.items()}})
         results.append(load(path))
     lines = ["# First strategy against learned strategy\n", f"Same unseen days, {REPEATS} plays of each puzzle. Written by the code.\n",

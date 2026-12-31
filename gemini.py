@@ -8,7 +8,7 @@ import urllib.request
 from news import load_env
 
 MODEL = "gemini-3.6-flash"
-MAX_CALLS = 300  # per run, so a bug can't run up a bill
+MAX_CALLS = 400  # per run, so a bug can't run up a bill
 used = {"calls": 0, "input_tokens": 0, "output_tokens": 0}
 
 

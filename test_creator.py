@@ -64,4 +64,10 @@ short = {**strategy, "mix": {**strategy["mix"], "sports/headline": 5, "sports/ar
 prompts.clear()
 puzzle, kinds = creator.create(articles, short, "test-3")
 assert len(prompts) >= 7 and len(kinds) == 8 and "Already used" in prompts[4]
+
+# No clue in a puzzle gives away another of its answers, even when many clues name one.
+creator.ask = lambda prompt, schema: [] if schema is creator.BAD else [
+    entry(n, clue=f"Seen near the {WORDS[(n + 2) % 24].lower()}" if n % 3 else f"Hint {n}") for n in range(24) if f"Article {n}:" in prompt]
+puzzle, _ = creator.create(articles, strategy, "test-4")
+assert not any(b["answer"].lower() in a["clue"] for a in puzzle["words"] for b in puzzle["words"])
 print("creator tests passed")
