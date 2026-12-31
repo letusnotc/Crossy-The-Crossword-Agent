@@ -1,12 +1,12 @@
 """One day's news, by topic, from World News API. Try it: python news.py 2026-12-30"""
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import html, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
 API = "https://api.worldnewsapi.com/search-news"
 TOPICS = {"sports": "sports", "entertainment": "entertainment", "current_affairs": "politics,business,technology"}
 PER_TOPIC = 30   # costs 1.3 points per topic; the free plan has 50 points a day
-MIN_CHARS = 500  # anything shorter is a stub, not a full article
+MIN_CHARS = 700  # shorter ones are stubs, or a 625-character notice one Hindi site returns
 
 
 def load_env():
@@ -45,12 +45,13 @@ def fetch_day(day):
         time.sleep(1.1)  # free plan: 1 request a second
         kept = 0
         for item in found:
-            text = item.get("text") or ""
-            if item["publish_date"][:10] != day or len(text) < MIN_CHARS or item["title"] in seen:
+            title, text = html.unescape(item["title"]), html.unescape(item.get("text") or "")
+            english = text.lower().count(" the ") >= 3  # the API's language filter lets Hindi and French through
+            if item["publish_date"][:10] != day or len(text) < MIN_CHARS or not english or title in seen:
                 continue
-            seen.add(item["title"])
+            seen.add(title)
             kept += 1
-            articles.append({"topic": topic, "title": item["title"], "text": text,
+            articles.append({"topic": topic, "title": title, "text": text,
                              "url": item["url"], "published_date": day})
         if not kept:
             raise SystemExit(f"No usable {topic} articles for {day}.")
