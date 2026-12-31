@@ -24,7 +24,7 @@ Use as many different articles as you can. For each entry return:
 - article: the article's number
 - quote: one sentence or title copied exactly from that article, containing the answer
 - answer: one single word of 3 to 9 letters, exactly as spelled in the quote. Pick names, places, teams, titles and
-  things that matter to the story. No abbreviations, and no dull words that could come from any story.
+  things that a reader of the story would remember, not side details. No abbreviations, and no dull words that could come from any story.
 - clue: at most 14 words, true according to the quote and about this news story, with only one sensible answer.
   Write it like a crossword clue, not a quiz question. Never use the answer or a form of it, and never say
   "first name", "surname", "article" or "headline".
