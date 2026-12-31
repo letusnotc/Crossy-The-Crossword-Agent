@@ -4,6 +4,7 @@ import io
 import json
 import tempfile
 from pathlib import Path
+from xml.etree import ElementTree
 
 import learner
 import run
@@ -112,4 +113,10 @@ with contextlib.redirect_stdout(quiet):
     run.final(["2026-12-04", "2026-12-05"])
 assert not used and run.load(run.OUT / "final-2.json")["puzzle_id"] == "final-2"
 assert "| learned | sports_fan | 5, 5, 5 / 5, 5, 5 | 5.0 | 6 of 6 |" in (run.OUT / "comparison.md").read_text(encoding="utf-8")
+
+# Charts: every chart is valid SVG with the right number of marks, and the page has one row per round.
+marks = {n: len(list(ElementTree.parse(run.OUT / f"{n}.svg").iter("{http://www.w3.org/2000/svg}circle"))) for n in ("solved", "off_target", "comparison")}
+assert marks == {"solved": 9, "off_target": 0, "comparison": 36}
+page = (run.OUT / "progress.md").read_text(encoding="utf-8")
+assert "| 1 | 2026-" in page and "| 3 | 2026-" in page and page.count("Kept:") == page.count("Undone:") == 1
 print("learner tests passed")

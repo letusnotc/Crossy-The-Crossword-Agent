@@ -1,7 +1,7 @@
 """Runs everything.
 
 python run.py learn                                      5 rounds of learning, one day's news each
-python run.py final 2026-12-31 2027-01-01 2027-01-02     the learned creator on unseen days, compared with where it started
+python run.py final 2026-12-20 2026-12-31 2027-01-01     the learned creator on unseen days, compared with where it started
 
 Both save after every round, so running the same command again carries on after a crash.
 """
@@ -9,6 +9,7 @@ import json
 import sys
 from pathlib import Path
 
+import charts
 import gemini
 from check_puzzle import LIMIT, check
 from creator import create
@@ -17,7 +18,7 @@ from learner import observe, off_target, propose, scores
 from player import play_all, read_news
 
 OUT = Path(__file__).with_name("results")
-LEARNING_DAYS = ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"]
+LEARNING_DAYS = ["2026-12-21", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]  # none used while building this
 REPEATS = 3  # plays per puzzle when comparing, because one play can be lucky
 
 
@@ -95,6 +96,7 @@ def learn(days):
         save(f"strategy-after-round-{number}.json", state["strategy"])
         save("improvement_log.md", state["log"])
         save("state.json", state)  # last, so a crash before this repeats the round
+        charts.draw(OUT)
         print(f"Round {number}: {summary}")
 
 
@@ -128,6 +130,7 @@ def final(days):
             lines.append(f"| {name} | {persona} | {' / '.join(', '.join(map(str, d)) for d in by_day)} | {sum(flat) / len(flat):.1f} "
                          f"| {sum(5 <= s <= 6 for s in flat)} of {len(flat)} |")
     save("comparison.md", "\n".join(lines) + "\n")
+    charts.draw(OUT)
     print("\n".join(lines))
 
 
