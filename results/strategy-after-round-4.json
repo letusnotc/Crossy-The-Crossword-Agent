@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "mix": {
+    "sports/headline": 1,
+    "sports/article": 2,
+    "entertainment/headline": 1,
+    "entertainment/article": 2,
+    "current_affairs/headline": 1,
+    "current_affairs/article": 1
+  },
+  "rules": [
+    {
+      "id": "v1-1",
+      "text": "For article-level clues, replace niche side details with major story achievements, key opponents, or prominent events so that readers of that section can reliably solve them.",
+      "results": [
+        5.3,
+        7,
+        3,
+        5,
+        3.0
+      ]
+    },
+    {
+      "id": "v2-1",
+      "text": "For headline-level clues, focus strictly on specific core events while avoiding major iconic details or broad context that allow non-domain readers to easily guess the answer.",
+      "results": [
+        3.0
+      ]
+    }
+  ]
+}

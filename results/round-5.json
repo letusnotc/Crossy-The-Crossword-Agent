@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#SAND###C",
+    "N###E#C#I",
+    "I#G#V#A#T",
+    "Z#O#G#R#A",
+    "ARSENAL#D",
+    "M#L###S#E",
+    "#MITCHELL",
+    "##N###N##",
+    "##G######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SAND",
+      "clue": "Natural resource extracted and traded in a disputed local business defended by a politician.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Jagga Reddy sparks row over remarks on alleged illegal sand trade",
+        "url": "https://telanganatoday.com/jagga-reddy-sparks-row-over-remarks-on-alleged-illegal-sand-trade",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DEVGN",
+      "clue": "Golmaal star who joked about nodding along while his wife Kajol talks",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kaun Banega Crorepati 18: Host Amitabh Bachchan teases Golmaal 5 boys on marriage hacks",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/kaun-banega-crorepati-18-host-amitabh-bachchan-teases-golmaal-5-boys-on-marriage-hacks/articleshow/137112176.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CITADEL",
+      "clue": "High-budget Prime Video spy thriller series cancelled after two seasons",
+      "topic": "entertainment",
+      "source": {
+        "title": "Priyanka Chopra's Citadel Season 3 Axed",
+        "url": "https://www.rediff.com/movies/report/priyanka-chopras-citadel-season-3-gets-cancelled/20261228.htm",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "NIZAM",
+      "clue": "Ruler whose relative purchased an Egyptian mummy that was later gifted to a museum.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Egyptian Mummy At Risk In Hyderabad",
+        "url": "https://www.deccanchronicle.com/southern-states/telangana/egyptian-mummy-at-risk-in-hyderabad-2018156",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CARLSEN",
+      "clue": "Six-time world rapid champion who drew his final-round game.",
+      "topic": "sports",
+      "source": {
+        "title": "V Pranav beats R. Praggnanandhaa to win World Rapid Chess Championship",
+        "url": "https://economictimes.indiatimes.com/news/sports/chess/v-pranav-beats-r-praggnanandhaa-to-win-world-rapid-chess-championship/articleshow/137120780.cms",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "GOSLING",
+      "clue": "Actor cast as Ghost Rider in the MCU's paranormal 2028 lineup",
+      "topic": "entertainment",
+      "source": {
+        "title": "Iron Man 4: Is Robert Downey Jr. Returning as Tony Stark After Avengers: Secret Wars?",
+        "url": "https://dailyresearchplot.com/2026/12/28/iron-man-4-is-robert-downey-jr-returning-as-tony-stark-after-avengers-secret-wars",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ARSENAL",
+      "clue": "Team held to a 1-1 draw despite dominating possession.",
+      "topic": "sports",
+      "source": {
+        "title": "Crystal Palace hold Arsenal to 1-1 draw as Axel Disasi strikes late in Premier League clash",
+        "url": "https://www.livemint.com/sports/football-news/crystal-palace-hold-arsenal-to-1-1-draw-as-axel-disasi-strikes-late-in-premier-league-clash-11798420888808.html",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "MITCHELL",
+      "clue": "Batter who shared a key session-long partnership while scoring 64 runs.",
+      "topic": "sports",
+      "source": {
+        "title": "Tom Blundell’s eighth Test ton puts New Zealand in control at MCG",
+        "url": "https://telanganatoday.com/tom-blundells-eighth-test-ton-puts-new-zealand-in-control-at-mcg",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAND"
+        },
+        {
+          "word": "3D",
+          "guess": "CITADEL"
+        },
+        {
+          "word": "5D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "7A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": "NIZAM"
+        },
+        {
+          "word": "8A",
+          "guess": "BLUNDELL"
+        },
+        {
+          "word": "2D",
+          "guess": "DEVGN"
+        },
+        {
+          "word": "6D",
+          "guess": "GOSLING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CITADEL"
+        },
+        {
+          "word": "7A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "1A",
+          "guess": "SAND"
+        },
+        {
+          "word": "2D",
+          "guess": "DEVGN"
+        },
+        {
+          "word": "4D",
+          "guess": "NIZAM"
+        },
+        {
+          "word": "5D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAND"
+        },
+        {
+          "word": "3D",
+          "guess": "CITADEL"
+        },
+        {
+          "word": "4D",
+          "guess": "NIZAM"
+        },
+        {
+          "word": "7A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "2D",
+          "guess": "DEVGN"
+        },
+        {
+          "word": "5D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "6D",
+          "guess": "GOSLING"
+        },
+        {
+          "word": "8A",
+          "guess": "BLUNDELL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

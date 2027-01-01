@@ -1,0 +1,220 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-19",
+  "grid": [
+    "BARCELONA",
+    "E##O#####",
+    "NIVRITHI#",
+    "G##R#####",
+    "ANKITA##P",
+    "L##D####R",
+    "S#KOLKATA",
+    "###R####J",
+    "#PASWAN#A"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BARCELONA",
+      "clue": "Spanish university where strength coach Silvia Tuya Vinas previously lectured.",
+      "topic": "sports",
+      "source": {
+        "title": "Who is Silvia Tuya Vinas? Manchester United's first female senior team coach makes history, joins Mauricio Pochettino",
+        "url": "https://www.livemint.com/sports/football-news/silvia-tuya-vinas-manchester-united-first-female-senior-team-coach-makes-history-joins-mauricio-pochettino-11797682377868.html",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BENGALS",
+      "clue": "NFL team that recently handed Travis Kelce's squad a brutal loss",
+      "topic": "entertainment",
+      "source": {
+        "title": "Travis Kelce's Parenting Views Resurface Amid Taylor Swift Baby Rumors",
+        "url": "https://sports.ndtv.com/us/nfl/kids-are-gonna-be-idiots-travis-kelce-s-views-on-raising-kids-resurface-amid-taylor-swift-pregnancy-rumors-12488552",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CORRIDORS",
+      "clue": "Green pathways along Hyderabad's Outer Ring Road earned HMDA national recognition.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hyderabad: HMDA wins two Gold SKOCH Awards",
+        "url": "https://telanganatoday.com/hmda-wins-two-gold-skoch-awards",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NIVRITHI",
+      "clue": "Daughter born in 2008 whose arrival helped reunite the family",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chiranjeevi Says He Wasn't 'Petty' To Oppose Daughter Sreeja's Love",
+        "url": "https://www.ndtv.com/entertainment/chiranjeevi-breaks-silence-on-daughter-sreejas-elopement-says-he-never-opposed-love-12486123",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ANKITA",
+      "clue": "Television star who visited Assam with her husband on her birthday",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ankita Lokhande celebrates her birthday by taking blessings from Maa Kamakhya",
+        "url": "https://bhaskarlive.in/others/ankita-lokhande-celebrates-her-birthday-by-taking-blessings-from-maa-kamakhya-2180776",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "PRAJA",
+      "clue": "First word of the public grievance redressal campaign launched in Mysuru.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Minister inaugurates ‘Praja Seva Abhiyan’",
+        "url": "https://starofmysore.com/minister-inaugurates-praja-seva-abhiyan",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "KOLKATA",
+      "clue": "City hosting the opening match of India's ODI series against Zimbabwe.",
+      "topic": "sports",
+      "source": {
+        "title": "India's Zimbabwe ODI Captaincy: Kishan, Verma Frontrunners",
+        "url": "https://www.rediff.com/cricket/report/indias-zimbabwe-odi-captaincy-kishan-verma-frontrunners/20261219.htm",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "PASWAN",
+      "clue": "Batter who scored 22 runs to help Falcon Risers Hyderabad post 120.",
+      "topic": "sports",
+      "source": {
+        "title": "Viren Nyanit shines on debut as Hyderabad beat Kolkata",
+        "url": "https://telanganatoday.com/viren-nyanit-shines-on-debut-as-hyderabad-beat-kolkata",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ANKITA"
+        },
+        {
+          "word": "5D",
+          "guess": "PRAJA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ANKITA"
+        },
+        {
+          "word": "5D",
+          "guess": "PRAJA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    }
+  ]
+}

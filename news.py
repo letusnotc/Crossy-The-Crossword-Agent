@@ -1,5 +1,5 @@
 """One day's news, by topic, from World News API. Try it: python news.py 2026-12-30"""
-import html, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import html, http.client, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -17,6 +17,12 @@ def load_env():
             os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
 
 
+class _IPv4(urllib.request.HTTPSHandler):
+    """The API's IPv6 address times out on some networks; an IPv4 source address skips it."""
+    def https_open(self, request):
+        return self.do_open(http.client.HTTPSConnection, request, source_address=("0.0.0.0", 0))
+
+
 def _get(params):
     load_env()
     key = os.environ.get("WORLD_NEWS_API_KEY")
@@ -25,7 +31,7 @@ def _get(params):
     request = urllib.request.Request(f"{API}?{urllib.parse.urlencode(params)}",
                                      headers={"x-api-key": key, "User-Agent": "news-crossword/1.0"})
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
+        with urllib.request.build_opener(_IPv4).open(request, timeout=30) as response:
             print("News API points left today:", response.headers.get("X-API-Quota-Left"), file=sys.stderr)
             return json.load(response)
     except urllib.error.HTTPError as error:
