@@ -1,4 +1,5 @@
 """Run: python test_news.py (no key or network needed)"""
+import os, socket, urllib.error
 import news
 
 news.time.sleep = lambda s: None
@@ -13,6 +14,7 @@ def fake_get(params):
                      item("stub " + c, text="the the the " * 52), item("empty " + c, text=None)]}
 
 
+real_get = news._get
 news._get = fake_get
 got = news.fetch_day("2026-12-30")
 assert [a["title"] for a in got] == ["sports", "shared", "It's sports", "entertainment", "It's entertainment",
@@ -31,4 +33,24 @@ def stops(f):
 assert stops(lambda: news.fetch_day("2999-01-01")), "unfinished day must be refused"
 news._get = lambda p: {"news": []}
 assert stops(lambda: news.fetch_day("2026-12-30")), "a topic with no news must stop the run"
+
+# the API offers IPv6 first, but only IPv4 may be tried
+tried = []
+
+
+class FakeSocket(socket.socket):
+    def connect(self, address):
+        tried.append(address[0])
+        raise OSError("no network in tests")
+
+
+os.environ["WORLD_NEWS_API_KEY"] = "test"
+socket.socket = FakeSocket
+socket.getaddrinfo = lambda *a, **k: [(socket.AF_INET6, socket.SOCK_STREAM, 6, "", ("::1", 443, 0, 0)),
+                                      (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("127.0.0.1", 443))]
+try:
+    real_get({})
+except urllib.error.URLError:
+    pass
+assert tried == ["127.0.0.1"], tried
 print("news tests passed")

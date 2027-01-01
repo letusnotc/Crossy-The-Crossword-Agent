@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#SPENDING",
+    "########U",
+    "#R##P#G#R",
+    "BENGALURU",
+    "#L##L#P#G",
+    "#E##N#T#R",
+    "KARNATAKA",
+    "#S##D###M",
+    "#EXCUSES#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SPENDING",
+      "clue": "Extra net cash outgo sought by the government for food and fertiliser subsidies.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre seeks Parliament nod for ₹1.10 trillion additional spending in FY27",
+        "url": "https://www.business-standard.com/economy/news/centre-seeks-parliament-nod-for-1-10-trillion-additional-spending-in-fy27-126122101153_1.html",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GURUGRAM",
+      "clue": "City that hosted the CBSE North Zone Skating Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Harjap, Garv, Adiraj qualify for National Skating Championship - The Tribune",
+        "url": "https://www.tribuneindia.com/news/schools/harjap-garv-adiraj-qualify-for-national-skating-championship",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "RELEASE",
+      "clue": "Unannounced detail regarding the upcoming Home Alone project.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Macaulay Culkin Confirms New Home Alone Film, Will Return As Adult Kevin McCallister",
+        "url": "https://missmalini.com/macaulay-culkin-confirms-new-home-alone-film-will-return-as-adult-kevin-mccallister",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PALNADU",
+      "clue": "Andhra Pradesh district recording the highest percentage of adolescent pregnancies.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Teenage Pregnancies Cause Concern In AP",
+        "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/teenage-pregnancies-cause-concern-in-ap-2016281",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "GUPTA",
+      "clue": "Veteran actress who walked the runway wearing her designer daughter's collection.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ananya Panday Gives Bridal Dressing A New Meaning",
+        "url": "https://www.rediff.com/getahead/report/ananya-panday-gives-bridal-dressing-a-new-meaning/20261221.htm",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BENGALURU",
+      "clue": "City hosting the 64th National Skating Championship 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "Harjap, Garv, Adiraj qualify for National Skating Championship - The Tribune",
+        "url": "https://www.tribuneindia.com/news/schools/harjap-garv-adiraj-qualify-for-national-skating-championship",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "KARNATAKA",
+      "clue": "State team that survived a late scare from Services in the basketball championship.",
+      "topic": "sports",
+      "source": {
+        "title": "Senior National Basketball Championship: Karnataka men survive Services scare",
+        "url": "https://www.deccanherald.com/sports/other-sports/senior-national-basketball-championship-karnataka-men-survive-services-scare-4262877",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "EXCUSES",
+      "clue": "Justifications routinely offered by citizens and officials instead of demanding action against air pollution.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Another Delhi winter, another round of parties and convenient excuses",
+        "url": "https://www.newslaundry.com/2026/12/21/another-delhi-winter-another-round-of-parties-and-convenient-excuses",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "7A",
+          "guess": "KARNATAKA"
+        },
+        {
+          "word": "2D",
+          "guess": "GURUGRAM"
+        },
+        {
+          "word": "1A",
+          "guess": "SPENDING"
+        },
+        {
+          "word": "3D",
+          "guess": "REBOOTS"
+        },
+        {
+          "word": "4D",
+          "guess": "NANDYAL"
+        },
+        {
+          "word": "5D",
+          "guess": "NEENA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "NEENA"
+        },
+        {
+          "word": "7A",
+          "guess": "KARNATAKA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PALNADU"
+        },
+        {
+          "word": "7A",
+          "guess": "KARNATAKA"
+        },
+        {
+          "word": "8A",
+          "guess": "EXCUSES"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

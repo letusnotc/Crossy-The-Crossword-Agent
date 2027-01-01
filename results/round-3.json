@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "CHRISTMAS",
+    "H#####A##",
+    "ACCUSED##",
+    "O###A#D#S",
+    "S#BULLISH",
+    "####M#S#A",
+    "CHICAGO#R",
+    "####N#N#M",
+    "########A"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CHRISTMAS",
+      "clue": "Holiday during which Shah Rukh Khan shared a festive tree-decorating post with Suhana",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan celebrates Christmas with daughter Suhana, calls her his ‘Christmas gift’",
+        "url": "https://www.telegraphindia.com/entertainment/shah-rukh-khan-celebrates-christmas-with-daughter-suhana-calls-her-his-christmas-gift/cid/2196183",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CHAOS",
+      "clue": "Disruption predicted by China over new US semiconductor legislation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://china.timesofnews.com/breaking-news/china-warns-of-global-economic-chaos-over-us-chip-law",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MADDISON",
+      "clue": "Spurs player who scored the early winner against Bournemouth",
+      "topic": "sports",
+      "source": {
+        "title": "Tottenham Hotspur vs Bournemouth: James Maddison’s early goal ends Spurs’ four-match winless run",
+        "url": "https://www.livemint.com/sports/football-news/tottenham-hotspur-vs-bournemouth-james-maddison-s-early-goal-ends-spurs-four-match-winless-run-premier-league-epl-11798306227029.html",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ACCUSED",
+      "clue": "Perpetrator arrested in four hours after Ballr Pub shooting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pune pub shooting accused arrested in four hours",
+        "url": "https://telanganatoday.com/accused-held-after-pune-pub-shooting",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SALMAN",
+      "clue": "Bollywood star who turned 61 in December and received birthday wishes from Avtar Gill",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avtar Gill recalls working with Salman Khan, shares heartfelt birthday wish for the actor",
+        "url": "https://telanganatoday.com/avtar-gill-recalls-working-with-salman-khan-shares-heartfelt-birthday-wish-for-the-actor",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SHARMA",
+      "clue": "Chandigarh golfer who held the overnight lead at the TATA Open",
+      "topic": "sports",
+      "source": {
+        "title": "Kshitij Naveed Kaul shoots 63 to lead TATA Open by two",
+        "url": "https://telanganatoday.com/naveed-kaul-takes-two-shot-lead",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BULLISH",
+      "clue": "Positive market sentiment that gold futures could reach above 135,000",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bullion Cues: Bears retain the edge",
+        "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-bears-retain-the-edge/article71858590.ece",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CHICAGO",
+      "clue": "NFL team whose quarterback broke the career interception-percentage record",
+      "topic": "sports",
+      "source": {
+        "title": "Caleb Williams Breaks Aaron Rodgers' Interception Rate Record",
+        "url": "https://sports.ndtv.com/us/nfl/caleb-williams-breaks-aaron-rodgers-nfl-record-for-lowest-career-interception-percentage-12516307",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "2D",
+          "guess": "MADDISON"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARMA"
+        },
+        {
+          "word": "7A",
+          "guess": "CHICAGO"
+        },
+        {
+          "word": "3A",
+          "guess": "ACCUSED"
+        },
+        {
+          "word": "6A",
+          "guess": "BULLISH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "2D",
+          "guess": "MADDISON"
+        },
+        {
+          "word": "3A",
+          "guess": "ACCUSED"
+        },
+        {
+          "word": "5D",
+          "guess": "KSHITIJ"
+        },
+        {
+          "word": "6A",
+          "guess": "BULLISH"
+        },
+        {
+          "word": "7A",
+          "guess": "CHICAGO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "1D",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "2D",
+          "guess": "MADDISON"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "BULLISH"
+        },
+        {
+          "word": "3A",
+          "guess": "SUSPECT"
+        },
+        {
+          "word": "5D",
+          "guess": "KSHITIJ"
+        },
+        {
+          "word": "7A",
+          "guess": "BUFFALO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

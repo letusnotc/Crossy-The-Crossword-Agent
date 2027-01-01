@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#P#M####R",
+    "TELANGANA",
+    "#T#R##I#E",
+    "#R#K##R##",
+    "VAISHALI#",
+    "#P####I##",
+    "#O#SHANKR",
+    "#L####E##",
+    "FEMINISM#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PETRAPOLE",
+      "clue": "West Bengal border crossing towards which Sheikh Hasina travelled under VVIP convoy.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sheikh Hasina reaches Kolkata, heads towards Petrapole border for Bangladesh return, says Awami League",
+        "url": "https://telanganatoday.com/sheikh-hasina-reaches-kolkata-heads-towards-petrapole-border-for-bangladesh-return-says-awami-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MARKS",
+      "clue": "Nets executive who acquired forward Trey Murphy III in a trade with New Orleans.",
+      "topic": "sports",
+      "source": {
+        "title": "Trey Murphy III Has Earned $66.9 Million, Now Brooklyn Holds His Deal",
+        "url": "https://sports.ndtv.com/us/nba/trey-murphy-iii-net-worth-in-2026-a-112-million-deal-a-trade-to-brooklyn-and-66-9-million-earned-so-far-12518164",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "RAE",
+      "clue": "Distinctive New Zealand nightwatchman whose 17-ball innings at the MCG gained cult status.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia strikes late as New Zealand reaches 109-3 at stumps on Day 2 of Boxing Day test",
+        "url": "https://economictimes.indiatimes.com/news/sports/cricket/australia-strikes-late-as-new-zealand-reaches-109-3-at-stumps-on-day-2-of-boxing-day-test/articleshow/137089593.cms",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "TELANGANA",
+      "clue": "State expecting dry weather and shallow fog according to the weather report.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chill Grips Hyderabad, Fog Disrupts Travel",
+        "url": "https://www.deccanchronicle.com/southern-states/telangana/chill-grips-hyderabad-fog-disrupts-travel-2017880",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "AIRLINES",
+      "clue": "Domestic passenger carriers for which CAIT proposed a maximum fare price framework.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "CAIT urges Centre to introduce maximum airfare framework for domestic airlines",
+        "url": "https://www.ibtimes.co.in/cait-urges-centre-introduce-maximum-airfare-framework-domestic-airlines-909526",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "VAISHALI",
+      "clue": "Indian female Grandmaster who scored three wins and a draw to start strongly.",
+      "topic": "sports",
+      "source": {
+        "title": "FIDE World Rapid Championship 2026: Erigaisi, Praggnanandhaa Stumble as Vaishali Makes Strong Start",
+        "url": "https://www.timesnownews.com/sports/chess/fide-world-rapid-championship-2026-erigaisi-praggnanandhaa-stumble-as-vaishali-makes-strong-start-article-156729458",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SHANKR",
+      "clue": "12th Fail actress who donned her late mother's pink saree in Rishikesh",
+      "topic": "entertainment",
+      "source": {
+        "title": "Medha Shankr Wears Late Mother's Saree For Brother Apoorva's Wedding; Shares Emotional Note, Pics",
+        "url": "https://www.timesnownews.com/entertainment-news/web-series/medha-shankr-wears-late-mothers-saree-for-brother-apoorvas-wedding-shares-emotional-note-pics-article-156730492",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "FEMINISM",
+      "clue": "Social concept at the heart of the online controversy surrounding D'Souza's interview",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor Genelia D’Souza clarifies ‘feminism’ remarks after backlash",
+        "url": "https://www.tribuneindia.com/news/entertainment/actor-genelia-dsouza-clarifies-feminism-remarks-after-backlash",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PETRAPOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "FEMINISM"
+        },
+        {
+          "word": "5D",
+          "guess": "AIRLINES"
+        },
+        {
+          "word": "6A",
+          "guess": "VAISHALI"
+        },
+        {
+          "word": "7A",
+          "guess": "SHANKR"
+        },
+        {
+          "word": "2D",
+          "guess": "MARKS"
+        },
+        {
+          "word": "3D",
+          "guess": "RAE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SHANKR"
+        },
+        {
+          "word": "8A",
+          "guess": "FEMINISM"
+        },
+        {
+          "word": "1D",
+          "guess": "PETRAPOLE"
+        },
+        {
+          "word": "6A",
+          "guess": "VAISHALI"
+        },
+        {
+          "word": "5D",
+          "guess": "AIRLINES"
+        },
+        {
+          "word": "2D",
+          "guess": "MARKS"
+        },
+        {
+          "word": "3D",
+          "guess": "RAE"
+        },
+        {
+          "word": "4A",
+          "guess": "TELANGANA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PETRAPOLE"
+        },
+        {
+          "word": "5D",
+          "guess": "AIRLINES"
+        },
+        {
+          "word": "6A",
+          "guess": "VAISHALI"
+        },
+        {
+          "word": "8A",
+          "guess": "FEMINISM"
+        },
+        {
+          "word": "4A",
+          "guess": "TELANGANA"
+        },
+        {
+          "word": "7A",
+          "guess": "SHANKR"
+        },
+        {
+          "word": "2D",
+          "guess": "MARKS"
+        },
+        {
+          "word": "3D",
+          "guess": "RAE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}
