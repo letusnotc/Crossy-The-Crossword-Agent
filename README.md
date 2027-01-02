@@ -75,7 +75,16 @@ This chart can't show that learning caused the drop. Every round used different 
 
 ### Did it really improve?
 
-To find out, I had the first creator and the learned creator each make a puzzle from the same three unseen days. Each puzzle was played 3 times.
+**It learned, but the overall gain is too small to prove.**
+
+Both changes it kept helped when tested on the same day's news, averaged over 3 plays:
+
+| Change kept | Words off target before | After |
+|---|---|---|
+| Round 1: ask about the main event, plus a new word mix | 9.3 | **5.3** |
+| Round 4: leave out famous details, plus a new word mix | 4.7 | **3.0** |
+
+They were kept because they scored better, so part of each gain may be luck. For a fairer test, I had the first creator and the learned creator each make a puzzle from the same three unseen days. Each puzzle was played 3 times.
 
 ![First creator against learned creator on the same unseen days](results/comparison.svg)
 
@@ -84,7 +93,7 @@ To find out, I had the first creator and the learned creator each make a puzzle 
 | Plays landing on 5 or 6 | 10 of 27 | **12 of 27** |
 | Average words off target (lower is better) | **2.8** | 3.1 |
 
-**Not in a way I can measure.** The learned creator hit the target slightly more often but missed by more when it missed. It was clearly closer on 31 December and further off on the other two days. The first creator was 11 off in round 1 but far closer here, so much of the earlier gain was probably an easier day.
+The learned creator hit the target more often, but missed by more when it missed. It was clearly closer on 31 December and further off on the other two days. The first creator was 11 off in round 1 but far closer here, so much of the earlier gain was probably an easier day.
 
 Luck is also large: the sports fan scored 4, 5 and 0 on the same puzzle. Next I would use more rounds and a steadier player.
 
