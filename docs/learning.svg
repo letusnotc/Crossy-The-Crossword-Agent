@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="One learning round: play, diagnose, practise, replay, decide. A change is kept only if it brings scores at least one word closer to target on average; otherwise it is undone." font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/></marker></defs>
+<rect width="960" height="220" rx="14" fill="#ffffff"/>
+<rect x="16" y="18" width="168" height="106" rx="12" fill="#fef0e8" stroke="#f47230" stroke-width="1.5"/>
+<circle cx="40" cy="44" r="12" fill="#f47230"/>
+<text x="40" y="49" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="60" y="50" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Play</text>
+<text x="29" y="80" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">Three readers solve</text>
+<text x="29" y="99" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">today&#x27;s puzzle</text>
+<path d="M184,71 H205" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="206" y="18" width="168" height="106" rx="12" fill="#e6f5ec" stroke="#2a8f57" stroke-width="1.5"/>
+<circle cx="230" cy="44" r="12" fill="#2a8f57"/>
+<text x="230" y="49" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="250" y="50" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Diagnose</text>
+<text x="219" y="80" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">Maths adjusts word mix,</text>
+<text x="219" y="99" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">Gemini edits clue rules</text>
+<path d="M374,71 H395" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="396" y="18" width="168" height="106" rx="12" fill="#eaf3fd" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="420" cy="44" r="12" fill="#257de0"/>
+<text x="420" y="49" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="440" y="50" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Practise</text>
+<text x="409" y="80" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">New puzzle from the same</text>
+<text x="409" y="99" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">news, with the change</text>
+<path d="M564,71 H585" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="586" y="18" width="168" height="106" rx="12" fill="#fef0e8" stroke="#f47230" stroke-width="1.5"/>
+<circle cx="610" cy="44" r="12" fill="#f47230"/>
+<text x="610" y="49" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="630" y="50" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Replay</text>
+<text x="599" y="80" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">Both puzzles are played</text>
+<text x="599" y="99" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">3 times to reduce luck</text>
+<path d="M754,71 H775" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="776" y="18" width="168" height="106" rx="12" fill="#e6f5ec" stroke="#2a8f57" stroke-width="1.5"/>
+<circle cx="800" cy="44" r="12" fill="#2a8f57"/>
+<text x="800" y="49" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<text x="820" y="50" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Decide</text>
+<text x="789" y="80" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">Is it at least 1 word closer</text>
+<text x="789" y="99" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">to target on average?</text>
+<path d="M822,124 V160 H560" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M898,124 V198 H560" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="816" y="153" font-size="13" fill="#2a8f57" text-anchor="end" font-weight="700">yes</text>
+<text x="892" y="191" font-size="13" fill="#5f6368" text-anchor="end" font-weight="700">no</text>
+<text x="550" y="165" font-size="13.5" fill="#191919" text-anchor="end" font-weight="600">Keep the change for the next round</text>
+<text x="550" y="203" font-size="13.5" fill="#191919" text-anchor="end" font-weight="600">Undo it, and remember that it didn&#x27;t help</text>
+<path d="M290,160 H100 V126" fill="none" stroke="#9aa0a6" stroke-width="2" marker-end="url(#a)"/>
+<path d="M260,198 H76 V126" fill="none" stroke="#9aa0a6" stroke-width="2" marker-end="url(#a)"/>
+<text x="112" y="150" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">next day&#x27;s news</text>
+</svg>

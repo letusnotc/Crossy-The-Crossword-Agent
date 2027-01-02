@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "FEROZEPUR",
+    "##A##X#S#",
+    "##M##C#H#",
+    "#KAREENA#",
+    "##M##L###",
+    "I#O##SHAH",
+    "R#H##I###",
+    "G#A##O###",
+    "CENTURION"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "FEROZEPUR",
+      "clue": "Punjab district where an armed intruder attempted cross-border infiltration",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India summons Pak envoy over border row",
+        "url": "https://navhindtimes.in/national-news/india-summons-pak-envoy-over-border-row",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RAMAMOHAN",
+      "clue": "Singles runner-up in the 75+ category at the HOTA tennis event.",
+      "topic": "sports",
+      "source": {
+        "title": "Ashok Reddy clinches double crown at HOTA National Tennis Championship",
+        "url": "https://telanganatoday.com/ashok-reddy-clinches-double-crown-at-hota-national-tennis-championship",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "EXCELSIOR",
+      "clue": "News publication reporting on the state-level martial arts championship in Jammu.",
+      "topic": "sports",
+      "source": {
+        "title": "J&K UT Karate Championship from today - Daily Excelsior",
+        "url": "https://www.dailyexcelsior.com/jk-ut-karate-championship-from-today",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "USHA",
+      "clue": "Musical artist whose event the Sangli royal head was returning to attend.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bhagyashree's Father Vijaysinh Patwardhan Meets With Car Accident; Sangli Royal Family Head Unhurt",
+        "url": "https://www.timesnownews.com/entertainment-news/bollywood/bhagyashrees-father-vijaysinh-patwardhan-meets-with-car-accident-sangli-royal-family-head-unhurt-article-156703770",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "KAREENA",
+      "clue": "Actress mother celebrating her elder son Taimur turning ten.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kareena Kapoor & Saif Ali Khan are 'proud parents' to 10-year-old Taimur",
+        "url": "https://bhaskarlive.in/others/kareena-kapoor-amp-saif-ali-khan-are-proud-parents-to-10-year-old-taimur-2181054",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "IRGC",
+      "clue": "Iranian naval force that reported oil tankers hitting naval mines",
+      "topic": "current_affairs",
+      "source": {
+        "title": "IRGC says two tankers hit naval mines",
+        "url": "https://telanganatoday.com/irgc-says-two-tankers-hit-naval-mines",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "SHAH",
+      "clue": "Superstar who shared screen space with Pannu for the first time.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Taapsee Pannu recalls Dunki casting",
+        "url": "https://telanganatoday.com/taapsee-recalls-dunki-casting",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CENTURION",
+      "clue": "Venue hosting the second Test between South Africa and England.",
+      "topic": "sports",
+      "source": {
+        "title": "1st Test: Gus Atkinson, Ollie Robinson star as England beat South Africa by 218 runs",
+        "url": "https://zeenews.india.com/sports/cricket/article-1st-test-gus-atkinson-ollie-robinson-star-as-england-beat-south-africa-by-218-runs-3165383",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "EXCELSIOR"
+        },
+        {
+          "word": "5A",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "6D",
+          "guess": "IRGC"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAMOHAN"
+        },
+        {
+          "word": "8A",
+          "guess": "WANDERERS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "USHA"
+        },
+        {
+          "word": "5A",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "6D",
+          "guess": "IRGC"
+        },
+        {
+          "word": "7A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "3D",
+          "guess": "EXCELSIOR"
+        },
+        {
+          "word": "1A",
+          "guess": "FEROZEPUR"
+        },
+        {
+          "word": "8A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "2D",
+          "guess": "NAGARAJAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FEROZEPUR"
+        },
+        {
+          "word": "3D",
+          "guess": "EXCELSIOR"
+        },
+        {
+          "word": "5A",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "6D",
+          "guess": "IRGC"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SRK"
+        },
+        {
+          "word": "8A",
+          "guess": "CENTURION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

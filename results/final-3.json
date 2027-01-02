@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#POMONA##",
+    "###I###K#",
+    "CHARMINAR",
+    "###Z###N#",
+    "#K#A#SAIF",
+    "#U#P#H#T#",
+    "#M#U#A#K#",
+    "#BIRTHDAY",
+    "#H#####R#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "POMONA",
+      "clue": "Southern California location selected to host the cricket competition at the 2028 Games",
+      "topic": "sports",
+      "source": {
+        "title": "ICC and IOC announce five cricket teams for Los Angeles 2028 Olympics",
+        "url": "https://indiantelevision.com/television/icc-and-ioc-announce-five-cricket-teams-for-los-angeles-2028-olympics",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MIRZAPUR",
+      "clue": "Prime Video action crime film starring Pankaj Tripathi as Akhandanand Tripathi.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Had a desire to come again’: Pankaj Tripathi visits Mahakaal temple after three years",
+        "url": "https://www.orissapost.com/had-a-desire-to-come-again-pankaj-tripathi-visits-mahakaal-temple-after-three-years",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "KANITKAR",
+      "clue": "India's stand-in batting coach who publicly defended Shreyas Iyer's technique against short balls",
+      "topic": "sports",
+      "source": {
+        "title": "Kanitkar backs Shreyas Iyer to face short-ball test",
+        "url": "https://thenewsmill.com/2027/01/kanitkar-backs-shreyas-iyer-to-face-short-ball-test",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CHARMINAR",
+      "clue": "Historic landmark among the places that held midnight celebrations in Hyderabad.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Hyderabad rings in 2027 peacefully",
+        "url": "https://www.deccanchronicle.com/southern-states/telangana/hyderabad-rings-in-2027-peacefully-2019249",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "KUMBH",
+      "clue": "Major festival preparations observed by Pankaj Tripathi in Ujjain.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Had a desire to come again’: Pankaj Tripathi visits Mahakaal temple after three years",
+        "url": "https://www.orissapost.com/had-a-desire-to-come-again-pankaj-tripathi-visits-mahakaal-temple-after-three-years",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "SAIF",
+      "clue": "Actor who played Ranvir Singh in the first two Race movies.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Race 4: After Saif Ali Khan's exit, daughter Sara Ali Khan emerges as possible new addition?",
+        "url": "https://odishatv.in/entertainment/race-4-after-saif-ali-khans-exit-daughter-sara-ali-khan-emerges-as-possible-new-addition-12976508",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "SHAH",
+      "clue": "Cricket administrator who expressed hope for progress and new opportunities in the new year",
+      "topic": "sports",
+      "source": {
+        "title": "'Dream a little bigger': Gambhir greets fans on New Year's day",
+        "url": "https://www.rediff.com/cricket/report/gambhir-bcci-ipl-teams-wish-happy-new-year-2027/20270101.htm",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BIRTHDAY",
+      "clue": "Personal occasion celebrated by former Bihar Chief Minister Rabri Devi.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rabri Devi celebrates 68th birthday; Tej Pratap posts emotional message for mother",
+        "url": "https://bhaskarlive.in/others/rabri-devi-celebrates-68th-birthday-tej-pratap-posts-emotional-message-for-mother-2186105",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POMONA"
+        },
+        {
+          "word": "2D",
+          "guess": "MIRZAPUR"
+        },
+        {
+          "word": "3D",
+          "guess": "KANITKAR"
+        },
+        {
+          "word": "4A",
+          "guess": "CHARMINAR"
+        },
+        {
+          "word": "6A",
+          "guess": "SAIF"
+        },
+        {
+          "word": "7A",
+          "guess": "BIRTHDAY"
+        },
+        {
+          "word": "5D",
+          "guess": "KUMBH"
+        },
+        {
+          "word": "6D",
+          "guess": "SHAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MIRZAPUR"
+        },
+        {
+          "word": "3D",
+          "guess": "KANITKAR"
+        },
+        {
+          "word": "4A",
+          "guess": "CHARMINAR"
+        },
+        {
+          "word": "6A",
+          "guess": "SAIF"
+        },
+        {
+          "word": "7A",
+          "guess": "BIRTHDAY"
+        },
+        {
+          "word": "1A",
+          "guess": "POMONA"
+        },
+        {
+          "word": "5D",
+          "guess": "KUMBH"
+        },
+        {
+          "word": "6D",
+          "guess": "SHAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BIRTHDAY"
+        },
+        {
+          "word": "6A",
+          "guess": "SAIF"
+        },
+        {
+          "word": "1A",
+          "guess": "PASADENA"
+        },
+        {
+          "word": "2D",
+          "guess": "MIRZAPUR"
+        },
+        {
+          "word": "3D",
+          "guess": "KANITKAR"
+        },
+        {
+          "word": "4A",
+          "guess": "CHARMINAR"
+        },
+        {
+          "word": "5D",
+          "guess": "MAHA"
+        },
+        {
+          "word": "6D",
+          "guess": "SHAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
