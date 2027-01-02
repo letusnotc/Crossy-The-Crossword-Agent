@@ -3,34 +3,36 @@
 <meta charset="utf-8">
 <title>Crossy: a crossword engine that learns</title>
 <style>
-@page { size: A4; margin: 9mm 13mm }
-body { font: 9.3pt/1.33 "Segoe UI", Arial, sans-serif; color: #191919; margin: 0 auto; max-width: 184mm }
+@page { size: A4; margin: 8mm 13mm }
+body { font: 9.2pt/1.29 "Segoe UI", Arial, sans-serif; color: #191919; margin: 0 auto; max-width: 184mm }
 h1 { font-size: 15pt; margin: 0 }
-h2 { font-size: 10.5pt; margin: 6pt 0 1pt }
-p, ul { margin: 0 0 3pt } ul { padding-left: 13pt }
+h2 { font-size: 10.5pt; margin: 5pt 0 0 }
+p, ul { margin: 0 0 2pt } ul { padding-left: 13pt }
 .by { color: #555; margin-bottom: 4pt }
 table { border-collapse: collapse; width: 100%; margin: 3pt 0 }
 th, td { text-align: left; padding: 1.2pt 6pt 1.2pt 0; border-bottom: .5pt solid #ddd; font-size: 8.6pt }
 .bar { display: inline-block; height: 6.5pt; margin-right: 4pt; background: #257de0; border-radius: 0 2pt 2pt 0; print-color-adjust: exact }
-figure { margin: 4pt auto; width: 104mm } figure img { width: 100%; display: block }
+figure { margin: 2pt auto; width: 96mm } .wide { width: 158mm; margin: 2pt auto; display: block }
+figure img { width: 100%; display: block }
 </style>
 
 <h1>Crossy: a crossword engine that learns</h1>
 <p class="by">Arnav Pandey · github.com/letusnotc/Crossy-The-Crossword-Agent</p>
 
 <h2>How it works</h2>
-<p>The creator reads one day's news, writes more clues than it needs, and a second prompt rejects vague or unfair ones. Code checks that each answer really appears in its article, then fits 8 words into the grid. Three personas play. The learner reads their attempts, changes the strategy, and tests the change on a practice puzzle from the same news. It keeps a change only if the scores get clearly closer to 5 or 6. One command runs all five rounds.</p>
+<p>The creator turns one day's news into a crossword. Gemini writes more clues than it needs, a second prompt rejects the weak ones, and code checks that every answer is really in the news. Three readers then play. The learner studies every guess and edits the creator's strategy. One command runs all five rounds.</p>
+<img class="wide" src="docs/learning.svg" alt="One learning round: play, diagnose, practise, replay, then keep or undo the change">
 
 <h2>Key choices</h2>
 <ul>
-<li><b>The strategy is a small file</b> with two parts: the word mix (how many answers come from each topic, and from headlines or full articles) and up to 8 clue rules. Any change can be read, tested and undone.</li>
-<li><b>Maths picks the word mix; Gemini edits the clue rules.</b> The mix is about counting, so code works out each persona's likely score. Clues are about language.</li>
-<li><b>Changes must earn their place.</b> One play can be lucky, so each puzzle is played three times and a change must gain at least one word. In my simulation, a simpler test kept about two in three useless changes. This one keeps about one in four, but also misses almost half of the good ones.</li>
-<li><b>Gemini 3.6 Flash</b> does all the writing and playing because it is quick and cheap (about 49 calls a round). <b>World News API</b> gives full articles by date and topic. The rest is plain Python.</li>
+<li><b>The strategy is one small file.</b> It holds the word mix (how many answers come from each topic, and from headlines or full articles) and up to 8 clue rules. Any change can be read, tested and undone.</li>
+<li><b>Maths picks the mix and Gemini edits the rules.</b> Code can work out each reader's likely score from a mix. Clue writing needs a language model.</li>
+<li><b>A change has to gain at least one word over three plays.</b> One play can be lucky. In my simulation, a simpler test kept about two in three useless changes. This one keeps about one in four, but also misses almost half of the good ones.</li>
+<li><b>Gemini 3.6 Flash and World News API.</b> Gemini is quick and cheap, at about 49 calls a round. The news service gives full articles by date.</li>
 </ul>
 
 <h2>What I rejected</h2>
-<p><b>Fine-tuning:</b> five puzzles are far too little data. <b>Prompt optimisers such as GEPA or DSPy:</b> they need many more plays than five rounds give; I borrowed the idea of learning from written feedback. <b>A vector database:</b> there are at most 8 rules to remember. <b>A creator that rewrites its own code:</b> hard to check and easy to break.</p>
+<p>Five puzzles are far too little data for fine-tuning. GEPA and DSPy need many more plays, so I only borrowed GEPA's idea of learning from written feedback. With at most 8 rules to remember, I didn't need a vector database. I also ruled out a creator that rewrites its own code, because that is hard to check and easy to break.</p>
 
 <h2>What the creator learned</h2>
 <table>
@@ -41,19 +43,14 @@ figure { margin: 4pt auto; width: 104mm } figure img { width: 100%; display: blo
 <tr><td>4 (27 Dec)<td>7<td>8<td>8<td><i class="bar" style="width:30pt"></i>5<td><b>Kept:</b> leave out famous details anyone could guess from
 <tr><td>5 (28 Dec)<td>7<td>6<td>7<td><i class="bar" style="width:12pt"></i>2<td>Undone: use finer details of the story
 </table>
-<p>It learned two clue-writing rules. It went from too obscure to too easy, then pulled back. It tried other word mixes but ended on the one it started with.</p>
+<p>It kept two clue rules. The first fixed clues that were too obscure, and the second pulled back when they became too easy. It tried other word mixes but ended on the one it started with.</p>
 
 <h2>Did it improve?</h2>
-<p>It got closer, from 11 words off target to 2, but only 2 of the 15 scores landed on 5 or 6, and the puzzles ended slightly too easy. This alone isn't proof: each round had different news, and rounds 2 and 3 used the same strategy but were 7 and 3 off target. So I ran the first and learned creators on the same three unseen days, with three plays per puzzle.</p>
+<p>Scores went from 11 words off target to 2, but only 2 of the 15 landed on 5 or 6. Each round also had different news: rounds 2 and 3 used the same strategy but were 7 and 3 off. So I ran the first and learned creators on the same three unseen days, with three plays per puzzle.</p>
 <figure><img src="results/comparison.svg" alt="Scores of the first and learned creators on the same three unseen days, as dots per play"></figure>
-<p><b>Not in a way I can measure.</b> The learned creator landed on 5 or 6 in 12 of 27 plays, against 10 of 27 for the first. But it averaged 3.1 words off target, against 2.8. It was clearly closer on 31 December and further off on the other two days. The first creator was 11 off in round 1 but far closer here, so much of the earlier gain was probably an easier day, not learning. Luck is also large: the sports fan scored 4, 5 and 0 on one puzzle. Next I would use more rounds and a steadier player.</p>
+<p><b>Not in a way I can measure.</b> The learned creator landed on 5 or 6 in 12 of 27 plays, against 10 of 27 for the first, but averaged 3.1 words off target against 2.8. It was clearly closer on 31 December and further off on the other two days. The first creator was 11 off in round 1 but far closer here, so much of the earlier gain was probably an easier day. Luck is also large: the sports fan scored 4, 5 and 0 on one puzzle. Next I would use more rounds and a steadier player.</p>
 
 <h2>Where the player is unlike a real person</h2>
-<ul>
-<li><b>It knows too much.</b> In round 5, all three personas solved the same 6 words, whatever their topic. The player is told to use only everyday knowledge, but can't forget what the model knows.</li>
-<li><b>It may think like the writer.</b> Gemini writes the clues and solves them, so a clue that suits it may still confuse a person.</li>
-<li><b>It remembers too neatly.</b> It solves from written notes on every article in its topic. People skim, skip and forget.</li>
-<li><b>It can't be bored or delighted.</b> It scores difficulty, not fun, so a dull answer like SAND costs the creator nothing.</li>
-</ul>
+<p>It knows too much. In round 5, all three readers solved the same 6 words, whatever their topic. Gemini also writes the clues it solves, so a clue that suits it may still confuse a person. It works from tidy notes on every article in its topic, while people skim, skip and forget. And it can't be bored: a dull answer like SAND costs the creator nothing.</p>
 <p><b>Worth knowing:</b> I tuned the prompts by hand on other days (22–25 and 30 December) before the five rounds. The news service's connection failed before round 5, so I restarted the run from its saved state, with the same code and strategy.</p>
 </html>

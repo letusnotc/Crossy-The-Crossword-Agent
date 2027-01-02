@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 556" width="960" height="556" role="img" aria-label="How Crossy works: the day&#x27;s news goes to the creator and the player. The creator makes a puzzle, the player solves it, the learner studies every guess and updates the strategy that guides the next puzzle." font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9aa0a6"/></marker></defs>
+<rect width="960" height="556" rx="14" fill="#ffffff"/>
+<rect x="30" y="24" width="900" height="62" rx="12" fill="#f3f4f6" stroke="#5f6368" stroke-width="1.5"/>
+<text x="50" y="50" font-size="16" fill="#191919" text-anchor="start" font-weight="600">One day&#x27;s news</text>
+<text x="50" y="70" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">World News API, full articles</text>
+<text x="480" y="50" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">Sort and clean</text>
+<text x="480" y="70" font-size="12.5" fill="#5f6368" text-anchor="middle" font-weight="normal">Gemini fixes topics and drops repeated stories</text>
+<text x="910" y="50" font-size="13" fill="#191919" text-anchor="end" font-weight="normal">Kept in memory only</text>
+<text x="910" y="70" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="normal">article text is never saved</text>
+<path d="M185,86 V134" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M785,86 V134" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="197" y="115" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">articles</text>
+<text x="773" y="115" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="normal">own topic in full, the rest as headlines</text>
+<rect x="30" y="136" width="310" height="196" rx="12" fill="#eaf3fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="50" y="166" font-size="19" fill="#257de0" text-anchor="start" font-weight="700">Creator</text>
+<text x="320" y="166" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="normal">creator.py, grid.py</text>
+<circle cx="60" cy="196" r="10" fill="#257de0"/>
+<text x="60" y="200.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<text x="78" y="200.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Gemini writes 28 clues per topic</text>
+<circle cx="60" cy="229" r="10" fill="#257de0"/>
+<text x="60" y="233.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<text x="78" y="233.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Code checks each answer is in the news</text>
+<circle cx="60" cy="262" r="10" fill="#257de0"/>
+<text x="60" y="266.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<text x="78" y="266.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">A Gemini editor rejects weak clues</text>
+<circle cx="60" cy="295" r="10" fill="#257de0"/>
+<text x="60" y="299.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<text x="78" y="299.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Code fits 8 words into a 9×9 grid</text>
+<path d="M340,234 H395" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="417" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="434" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="451" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="468" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="502" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="519" y="154" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="171" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="171" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="188" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="468" y="188" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="188" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="502" y="188" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="519" y="188" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="536" y="188" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="205" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="205" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="434" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="451" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="468" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="502" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="519" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="536" y="222" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="239" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="239" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="519" y="239" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="417" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="434" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="451" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="468" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="502" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="519" y="256" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="273" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="485" y="273" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="519" y="273" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="400" y="290" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="417" y="290" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="434" y="290" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="451" y="290" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<rect x="468" y="290" width="17" height="17" fill="#ffffff" stroke="#191919" stroke-width="1"/>
+<text x="476.5" y="331" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">Puzzle</text>
+<path d="M558,234 H628" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="593" y="222" font-size="12.5" fill="#5f6368" text-anchor="middle" font-weight="normal">no answers</text>
+<rect x="630" y="136" width="300" height="196" rx="12" fill="#fef0e8" stroke="#f47230" stroke-width="1.5"/>
+<text x="650" y="166" font-size="19" fill="#f47230" text-anchor="start" font-weight="700">Player</text>
+<text x="910" y="166" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="normal">player.py</text>
+<text x="650" y="188" font-size="12.5" fill="#191919" text-anchor="start" font-weight="normal">Reads, takes notes, then solves from memory</text>
+<rect x="650" y="202" width="132" height="26" rx="13" fill="#ffffff" stroke="#f47230"/>
+<text x="716.0" y="219.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="normal">Sports fan</text>
+<text x="792" y="219.5" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">stops after 3 misses</text>
+<rect x="650" y="242" width="132" height="26" rx="13" fill="#ffffff" stroke="#f47230"/>
+<text x="716.0" y="259.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="normal">Entertainment fan</text>
+<text x="792" y="259.5" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">stops after 4</text>
+<rect x="650" y="282" width="132" height="26" rx="13" fill="#ffffff" stroke="#f47230"/>
+<text x="716.0" y="299.5" font-size="12.5" fill="#191919" text-anchor="middle" font-weight="normal">Current affairs fan</text>
+<text x="792" y="299.5" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">stops after 6</text>
+<path d="M780,332 V404" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="792" y="373" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">every guess</text>
+<rect x="400" y="406" width="530" height="128" rx="12" fill="#e6f5ec" stroke="#2a8f57" stroke-width="1.5"/>
+<text x="420" y="436" font-size="19" fill="#2a8f57" text-anchor="start" font-weight="700">Learner</text>
+<text x="910" y="436" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="normal">learner.py, run.py</text>
+<circle cx="430" cy="460" r="10" fill="#2a8f57"/>
+<text x="430" y="464.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<text x="448" y="464.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Finds what went wrong: maths for the word mix, Gemini for the clue rules</text>
+<circle cx="430" cy="487" r="10" fill="#2a8f57"/>
+<text x="430" y="491.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<text x="448" y="491.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Tries the change on a practice puzzle from the same news</text>
+<circle cx="430" cy="514" r="10" fill="#2a8f57"/>
+<text x="430" y="518.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<text x="448" y="518.5" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Keeps it only if scores get at least 1 word closer to target</text>
+<path d="M400,470 H342" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="371" y="459" font-size="12.5" fill="#5f6368" text-anchor="middle" font-weight="normal">keep</text>
+<rect x="30" y="406" width="310" height="128" rx="12" fill="#eaf3fd" stroke="#257de0" stroke-width="1.5"/>
+<text x="50" y="436" font-size="19" fill="#257de0" text-anchor="start" font-weight="700">Strategy</text>
+<text x="320" y="436" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="normal">strategy.json</text>
+<text x="50" y="464" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Word mix: how many words of each kind</text>
+<text x="50" y="488" font-size="13" fill="#191919" text-anchor="start" font-weight="normal">Clue rules: up to 8 short instructions</text>
+<text x="50" y="514" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">The only thing that changes between rounds</text>
+<path d="M185,406 V334" fill="none" stroke="#9aa0a6" stroke-width="2" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="197" y="373" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="normal">guides the next puzzle</text>
+</svg>
