@@ -23,3 +23,11 @@ Drawn by the code from the saved results. The full story is in [improvement_log.
 - Round 5: Changed the word mix: sports/article 2 to 3, entertainment/headline 1 to 0; Changed rule "For headline-level clues, focus strictly on specific core events while avoiding major iconic details or broad context that allow non-domain readers to easily guess the answer." to "For headline-level clues, describe the core event using distinct narrative details from the main story rather than general descriptors or broad context, ensuring only readers who scanned that topic can identify the answer." because Headline clues across current affairs, entertainment, and sports were solved by all three readers because their phrasing allowed easy guessing across domain boundaries.; Changed rule "For article-level clues, replace niche side details with major story achievements, key opponents, or prominent events so that readers of that section can reliably solve them." to "For article-level clues, focus on specific narrative actions and exact in-article outcomes rather than famous career achievements so that non-domain readers cannot easily solve them." because Article clues like DEVGN, NIZAM, and CARLSEN were solved by readers outside their respective domains because the clues referenced recognizable career traits or well-known general facts.. Undone: over 3 plays each, the practice puzzle averaged 2.7 off target, against 2.7 for this round's puzzle. A change must gain at least 1.
 
 A round that isn't listed changed nothing.
+
+## Did it really improve?
+
+Rounds use different news, so a score can move because a day was easier. Here both creators get the same days.
+
+![First creator against learned creator](comparison.svg)
+
+The numbers are in [comparison.md](comparison.md).

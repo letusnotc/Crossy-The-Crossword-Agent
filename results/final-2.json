@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#HARYANA#",
+    "Z####D###",
+    "I###DEVGN",
+    "M####L###",
+    "B#ALCARAZ",
+    "A####I#R#",
+    "BIRTHDAY#",
+    "W####E#A#",
+    "EMAIL####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "HARYANA",
+      "clue": "North Indian state that promoted 38 administrative service officers on New Year's Day.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "38 Haryana IAS officers promoted; 1997-batch Dr Rakesh Gupta promoted to Chief Secretary’s Grade",
+        "url": "https://www.tribuneindia.com/news/haryana/38-haryana-ias-officers-promoted-1997-batch-dr-rakesh-gupta-promoted-to-chief-secretarys-grade",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ADELAIDE",
+      "clue": "Australian venue where Nathan Smith put on an all-round show taking five wickets.",
+      "topic": "sports",
+      "source": {
+        "title": "Test Cricket's Best Of 2026: No Bumrah! Who Made The Cut?",
+        "url": "https://www.rediff.com/cricket/report/test-crickets-best-of-2026-no-bumrah-who-made-the-cut/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ZIMBABWE",
+      "clue": "African cricket team fine-tuning preparations at Eden Gardens for a historic ODI series.",
+      "topic": "sports",
+      "source": {
+        "title": "Zimbabwe sweat it out at Eden Gardens ahead of historic India ODI series",
+        "url": "https://www.rediff.com/cricket/report/ind-vs-zim-odis-zimbabwe-sweat-it-out-at-eden-gardens-ahead-of-historic-india-odi-series/20261231.htm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "DEVGN",
+      "clue": "Action director whose silent endurance during a whipping scene was recalled by Amitabh Bachchan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kaun Banega Crorepati 18: Amitabh Bachchan recalls Ajay Devgn’s father Veeru Devgn being whipped by Sunil Dutt during ‘Reshma Aur Shera’ shoot",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/kaun-banega-crorepati-18-amitabh-bachchan-recalls-ajay-devgns-father-veeru-devgn-being-whipped-by-sunil-dutt-during-reshma-aur-shera-shoot/articleshow/137195572.cms",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ALCARAZ",
+      "clue": "Spanish tennis star who defeated Alexander Zverev in the third-place playoff match.",
+      "topic": "sports",
+      "source": {
+        "title": "Musetti defeats Djokovic to claim Six Kings Slam crown",
+        "url": "https://assamtribune.com/sports/musetti-defeats-djokovic-to-claim-six-kings-slam-crown-1624517",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "ARYA",
+      "clue": "Iron and steel firm whose bank account was targeted in the fraudulent transfer.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PNB fraud accused fail to get bail",
+        "url": "https://www.mumbaimirror.com/mumbai/pnb-fraud-accused-fail-to-get-bail-2061234",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BIRTHDAY",
+      "clue": "Which personal occasion of Gautham G Sasi inside the house featured a celebration with host Mohanlal?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss Malayalam 8 fame Gautham G Sasi looks back at his cherished fanboy moments with Mohanlal",
+        "url": "https://timesofindia.indiatimes.com/tv/news/malayalam/bigg-boss-malayalam-8-fame-gautham-g-sasi-looks-back-at-his-cherished-fanboy-moments-with-mohanlal/articleshow/137197010.cms",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "EMAIL",
+      "clue": "What format of communication was used to send the bomb threat targeting Jalsa?",
+      "topic": "entertainment",
+      "source": {
+        "title": "Another Bomb Threat To Amitabh Bachchan's 'Jalsa' Bungalow",
+        "url": "https://www.ndtv.com/india-news/another-bomb-threat-to-amitabh-bachchans-jalsa-bungalow-12535124",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ZIMBABWE"
+        },
+        {
+          "word": "5A",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "1A",
+          "guess": "HARYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "4A",
+          "guess": "VEERU"
+        },
+        {
+          "word": "6D",
+          "guess": "AMNS"
+        },
+        {
+          "word": "7A",
+          "guess": "BIRTHDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "EMAIL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "VEERU"
+        },
+        {
+          "word": "8A",
+          "guess": "EMAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "BIRTHDAY"
+        },
+        {
+          "word": "3D",
+          "guess": "ZIMBABWE"
+        },
+        {
+          "word": "1A",
+          "guess": "HARYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "5A",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HARYANA"
+        },
+        {
+          "word": "3D",
+          "guess": "ZIMBABWE"
+        },
+        {
+          "word": "4A",
+          "guess": "VEERU"
+        },
+        {
+          "word": "6D",
+          "guess": "ARYA"
+        },
+        {
+          "word": "5A",
+          "guess": "ALCARAZ"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BIRTHDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "EMAIL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
